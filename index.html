@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>byNika Colour Report 2027</title>
+<meta name="theme-color" content="#F3F3EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://vgillerornik-pixel.github.io/bynika-colours/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vgillerornik-pixel.github.io/bynika-colours/">
+<meta property="og:title" content="byNika Colour Report 2027">
+<meta property="og:description" content="Five colour palettes for 2027 with hex codes, colour ratios and real-life mockups. Which palette are you?">
+<meta property="og:image" content="https://vgillerornik-pixel.github.io/bynika-colours/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="byNika Colour Report 2027">
+<meta name="twitter:description" content="Five colour palettes for 2027 with hex codes, colour ratios and real-life mockups.">
+<meta name="twitter:image" content="https://vgillerornik-pixel.github.io/bynika-colours/og.jpg">
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<meta name="description" content="Five colour palettes for 2027 by Nika: hex codes, how much of each colour to use, pairs that work, photo mockups and a quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400..700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+/* Layout: cool paper ground, hero with a remixable 2027 and a sticker, crossing tape ribbons, a quiz band,
+   then one full-bleed colour band per palette with real photo mockups in a calm 3-up grid. Motion is kept to
+   gentle reveals plus the sideways forecast slides. Single light look on purpose: every colour is a palette colour. */
+:root{
+  --paper:#F3F3EF;
+  --white:#FFFFFF;
+  --ink:#151515;
+  --ink-soft:#5E5E58;
+  --rule:rgba(21,21,21,.16);
+  --blue:#2340B5; --aqua:#4CC2BA; --clay:#C9826B; --fig:#4A1C3B; --pink:#FF9CC8; --orange:#FF6A2B; --chalk:#F2F1EC;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+  --mono:"DM Mono",ui-monospace,Menlo,monospace;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --max:1240px;
+  --g:clamp(16px,4vw,40px);
+  --spring:cubic-bezier(.2,.9,.25,1.25);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+button{font:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.wrap{width:100%;max-width:calc(var(--max) + 2 * var(--g));margin-inline:auto;padding-left:max(var(--g),env(safe-area-inset-left,0px));padding-right:max(var(--g),env(safe-area-inset-right,0px))}
+.eyebrow,.mini{font:500 11.5px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.1em;margin:0}
+.split .w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .06em .12em 0;margin-bottom:-.12em}
+.split .w>span,.split .c{display:inline-block}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* progress */
+.progress{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);height:4px;z-index:50;pointer-events:none;display:none}
+.progress span{display:block;height:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#2340B5 0 20%,#4CC2BA 20% 40%,#C9826B 40% 60%,#6F9E4C 60% 80%,#4A1C3B 80%)}
+.is-motion .progress{display:block}
+
+/* hero */
+.hero{padding-block:clamp(18px,3vw,30px) clamp(56px,9vw,120px)}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.08em}
+.brand{font:900 20px/1 var(--display);font-stretch:112%;letter-spacing:-.02em;text-transform:none}
+.hero h1{margin:clamp(40px,7vw,88px) 0 0;font-weight:inherit;position:relative}
+.kicker{display:block;font-family:var(--display);font-weight:800;font-stretch:62%;font-size:clamp(1.3rem,3.2vw,2.4rem);line-height:1;text-transform:uppercase;letter-spacing:.02em}
+.year{display:flex;font-family:var(--display);font-weight:900;font-stretch:125%;font-size:clamp(5.4rem,24.5vw,23rem);line-height:.82;letter-spacing:-.05em;margin-top:.06em;cursor:pointer;user-select:none;-webkit-user-select:none;width:max-content;max-width:100%}
+.year .d{display:inline-block;overflow:hidden;padding:0 .03em .03em 0}
+.year .d>span{display:inline-block;color:var(--dc);transition:color .45s ease}
+.hero-badge{position:absolute;right:0;top:clamp(-8px,-1vw,0px);width:clamp(92px,14vw,190px);aspect-ratio:1;filter:drop-shadow(0 8px 14px rgba(21,21,21,.18));transform:rotate(-12deg)}
+.hero-badge svg{display:block;width:100%;height:auto;overflow:visible}
+.spin{transform-origin:100px 100px}
+.hb-bg{fill:var(--pink)}
+.hb-t{fill:var(--blue);font-family:var(--display);font-weight:800;font-size:14.5px;letter-spacing:2.2px;text-transform:uppercase}
+.hb-star{fill:var(--orange)}
+.hero-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:end;margin-top:clamp(32px,5vw,64px)}
+.lede{font-size:clamp(1.15rem,1.9vw,1.5rem);line-height:1.4;max-width:30ch;margin:0;text-wrap:pretty}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:transform .25s ease,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-fill{background:var(--ink);color:var(--paper)}
+.btn-fill .ico{display:inline-block;transition:transform .4s ease}
+.btn-fill:hover .ico{transform:rotate(180deg)}
+.remix-now{font:500 11.5px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft);margin:12px 0 0;min-height:1.3em}
+.chips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,1vw,12px)}
+.chip{display:flex;flex-direction:column;gap:8px;text-decoration:none;min-width:0}
+.chip-strip{display:flex;flex-direction:column;height:clamp(130px,17vw,220px);box-shadow:0 0 0 1px rgba(21,21,21,.08),0 12px 24px -16px rgba(21,21,21,.5);transform:rotate(var(--rot,0deg));transition:transform .35s ease}
+.chip-strip i{display:block;background:var(--c);min-height:4px}
+.chip:hover .chip-strip,.chip:focus-visible .chip-strip{transform:rotate(0deg) translateY(-6px)}
+.chip-no{font:500 11px/1 var(--mono);color:var(--ink-soft)}
+.chip-name{font-size:13.5px;font-weight:600;line-height:1.2}
+
+.sec-title{font-family:var(--display);font-weight:800;font-stretch:100%;font-size:clamp(2.2rem,6vw,5rem);line-height:.92;letter-spacing:-.03em;margin:10px 0 0;text-wrap:balance}
+.sec-lede{font-size:clamp(1rem,1.5vw,1.2rem);max-width:58ch;color:var(--ink-soft);margin:18px 0 0}
+
+/* forecast slides */
+.forecast{padding-top:clamp(40px,6vw,80px);border-top:1px solid var(--rule)}
+.f-pin{display:flex;flex-direction:column}
+.f-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.f-nav{display:flex;gap:8px}
+.f-nav button{width:48px;height:48px;border:1.5px solid var(--ink);border-radius:50%;background:transparent;color:var(--ink);font-size:20px;cursor:pointer;display:grid;place-items:center}
+.f-nav button:hover{background:var(--ink);color:var(--paper)}
+.f-hint{display:none;font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;margin:0}
+.is-motion .f-nav{display:none}
+.is-motion .f-hint{display:block}
+.f-viewport{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline-offset:-3px}
+.f-viewport::-webkit-scrollbar{display:none}
+.f-track{display:flex;gap:clamp(10px,1.6vw,20px);width:max-content;padding-block:clamp(20px,3vw,32px) clamp(56px,8vw,96px);padding-left:max(var(--g),env(safe-area-inset-left,0px),calc((100vw - var(--max)) / 2));padding-right:max(var(--g),env(safe-area-inset-right,0px),calc((100vw - var(--max)) / 2))}
+.slide{flex:0 0 auto;width:min(84vw,960px);height:clamp(440px,70vh,620px);scroll-snap-align:start;scroll-margin-left:max(var(--g),calc((100vw - var(--max)) / 2));display:flex;flex-direction:column;padding:clamp(18px,3vw,40px);position:relative;overflow:hidden;min-width:0;border-radius:clamp(14px,2vw,26px)}
+.is-motion .f-pin{height:100vh;height:100svh;padding-top:clamp(16px,3vh,40px)}
+.is-motion .f-viewport{overflow:hidden;scroll-snap-type:none;flex:1;min-height:0}
+.is-motion .f-track{height:100%;padding-block:clamp(16px,2.5vh,28px) clamp(16px,3vh,40px)}
+.is-motion .slide{height:100%}
+.s-coty{background:var(--c);color:var(--t)}
+.s-label{font:500 12px/1.35 var(--mono);text-transform:uppercase;letter-spacing:.09em;margin:0;max-width:40ch}
+.s-big{font-family:var(--display);font-weight:900;font-stretch:100%;font-size:clamp(3rem,10.5vw,9.2rem);line-height:.84;letter-spacing:-.04em;margin:auto 0 0;text-wrap:balance}
+.s-meta{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:8px 28px;margin-top:clamp(16px,2.5vw,28px);padding-top:14px;border-top:1.5px solid currentColor;font-size:14.5px;line-height:1.4}
+.s-meta .code{font-family:var(--mono);font-size:13px;white-space:nowrap}
+.s-dot{position:absolute;right:clamp(18px,3vw,40px);top:clamp(18px,3vw,40px);width:clamp(70px,11vw,140px);aspect-ratio:1;border-radius:50%;background:var(--t);opacity:.16}
+.s-group{background:var(--white);color:var(--ink)}
+.s-title{font-family:var(--display);font-weight:800;font-stretch:112%;font-size:clamp(1.7rem,3.6vw,3.2rem);line-height:.95;letter-spacing:-.03em;margin:8px 0 0}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;flex:1;min-height:0;margin-top:clamp(14px,2vw,24px)}
+.tiles.six{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tile{background:var(--c);color:var(--t);padding:clamp(10px,1.4vw,16px);display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-width:0;min-height:0;border-radius:clamp(8px,1vw,14px)}
+.tile b{font-family:var(--display);font-weight:800;font-size:clamp(1rem,2.2vw,1.9rem);line-height:1;letter-spacing:-.02em}
+.tile span{font:400 11.5px/1.35 var(--mono)}
+.s-end{background:var(--ink);color:var(--paper)}
+.take{list-style:none;margin:auto 0 0;padding:0;display:grid;gap:clamp(14px,2vw,22px);counter-reset:t}
+.take li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:baseline;border-top:1px solid rgba(243,243,239,.25);padding-top:clamp(10px,1.4vw,16px)}
+.take li::before{counter-increment:t;content:counter(t);font:500 12px var(--mono)}
+.take b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(1.25rem,2.6vw,2.2rem);line-height:1;letter-spacing:-.02em}
+.take span{display:block;margin-top:6px;color:rgba(243,243,239,.75);font-size:15px;max-width:52ch}
+
+/* crossing tape ribbons */
+.tapes{position:relative;height:clamp(170px,22vw,280px);overflow:hidden}
+.tape{position:absolute;left:-6%;right:-6%;padding-block:clamp(10px,1.4vw,16px);box-shadow:0 10px 24px -14px rgba(21,21,21,.5)}
+.t1{top:16%;background:var(--blue);color:var(--chalk);transform:rotate(-4deg)}
+.t2{top:50%;background:var(--pink);color:var(--blue);transform:rotate(3deg)}
+.tape-row{display:flex;align-items:center;gap:clamp(16px,2vw,28px);width:max-content;white-space:nowrap;font-family:var(--display);font-weight:900;font-stretch:125%;font-size:clamp(1.3rem,3.3vw,2.8rem);line-height:1;text-transform:uppercase;letter-spacing:-.02em}
+.tape-row i{flex:none;width:.5em;height:.5em;background:currentColor;clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.t2 .tape-row{transform:translateX(-30%)}
+
+/* quiz */
+.quiz{background:var(--ink);color:var(--paper);padding-block:clamp(64px,9vw,120px)}
+.quiz .eyebrow{color:rgba(243,243,239,.7)}
+.quiz-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.quiz-sub{color:rgba(243,243,239,.72);font-size:clamp(1rem,1.5vw,1.15rem);max-width:36ch;margin:18px 0 0}
+.quiz-card{min-height:420px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.q-step{font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:rgba(243,243,239,.7);margin:0;display:flex;align-items:center;gap:10px}
+.q-dots{display:inline-flex;gap:6px}
+.q-dots i{width:22px;height:4px;border-radius:2px;background:rgba(243,243,239,.25)}
+.q-dots i.on{background:var(--paper)}
+.q-q{font-family:var(--display);font-weight:800;font-stretch:112%;font-size:clamp(1.9rem,4vw,3.4rem);line-height:.95;letter-spacing:-.03em;margin:0}
+.q-answers{display:grid;gap:10px}
+.qa{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;text-align:left;padding:16px 20px;border-radius:999px;border:1.5px solid rgba(243,243,239,.35);background:transparent;color:var(--paper);font-size:clamp(1rem,1.5vw,1.15rem);font-weight:600;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .25s ease}
+.qa::after{content:"→";font-family:var(--mono);opacity:.6}
+.qa:hover,.qa:focus-visible{background:var(--h);color:var(--ht);border-color:var(--h);transform:translateX(4px)}
+.q-result{display:flex;flex-direction:column;gap:16px}
+.q-name{font-family:var(--display);font-weight:900;font-stretch:112%;font-size:clamp(2.4rem,6vw,5rem);line-height:.9;letter-spacing:-.04em;margin:0}
+.q-strip{display:flex;height:clamp(70px,9vw,110px);border-radius:16px;overflow:hidden}
+.q-strip i{background:var(--c)}
+.q-mood{margin:0;font-size:clamp(1.05rem,1.6vw,1.25rem);color:rgba(243,243,239,.85);max-width:44ch}
+.q-actions{display:flex;flex-wrap:wrap;gap:10px}
+.quiz .btn{border-color:var(--paper);color:var(--paper)}
+.quiz .btn-fill{background:var(--paper);color:var(--ink)}
+.q-share{margin:0;font:500 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:rgba(243,243,239,.6)}
+
+.pal-intro{padding-block:clamp(56px,8vw,110px) clamp(40px,6vw,72px)}
+
+/* palette bands */
+.pal{background:var(--bg);color:var(--fg);padding-block:clamp(64px,9vw,128px);overflow-x:clip;position:relative;
+  --muted:color-mix(in srgb,var(--fg) 74%,var(--bg));
+  --line:color-mix(in srgb,var(--fg) 24%,transparent)}
+.pal-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px 24px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px}
+.pal-no{font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;margin:0}
+.pal-no span{opacity:.6}
+.pal-built{margin:0;font-size:14.5px;color:var(--muted);max-width:56ch;text-align:right}
+.pal-built b{color:var(--fg);font-weight:600}
+.pal-name{margin:clamp(18px,3vw,36px) 0 0;font-family:var(--display);font-size:var(--nsize,clamp(2.75rem,9vw,8.5rem));font-weight:var(--nw,800);font-stretch:var(--ns,100%);line-height:.88;letter-spacing:-.03em;text-wrap:balance}
+.p1 .pal-name{--nw:900;--ns:125%;--nsize:clamp(2.3rem,8vw,7.4rem);text-transform:uppercase}
+.p2 .pal-name{--nw:800;--ns:100%;text-transform:lowercase}
+.p3 .pal-name{--nw:800;--ns:62%;--nsize:clamp(3.4rem,13vw,12rem);text-transform:uppercase;letter-spacing:-.01em}
+.p4 .pal-name{--nw:600;--ns:112%}
+.p5 .pal-name{font-family:var(--serif);font-style:italic;font-weight:400;--nsize:clamp(3.4rem,12vw,11rem);letter-spacing:-.015em;line-height:.9}
+.pal-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);margin-top:clamp(28px,4.5vw,56px)}
+.pal-info{display:grid;gap:clamp(26px,3.4vw,40px);align-content:start;min-width:0}
+.pal-mood{font-size:clamp(1.1rem,1.7vw,1.38rem);line-height:1.45;max-width:40ch;margin:0;text-wrap:pretty}
+.block{display:grid;gap:12px;min-width:0}
+.mini{opacity:.78}
+.ratio{display:flex;gap:3px;height:54px}
+.seg{background:var(--c);color:var(--t);display:flex;align-items:flex-end;padding:5px;font:500 11px/1 var(--mono);min-width:0;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line);border-radius:6px}
+.seg span::after{content:"%"}
+.combos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.combo{min-width:0}
+.combo-tile{aspect-ratio:1/.82;display:flex;flex-direction:column;justify-content:space-between;padding:12px;box-shadow:inset 0 0 0 1px var(--line);border-radius:12px}
+.combo-aa{font:900 clamp(2rem,3.4vw,3rem)/1 var(--display);letter-spacing:-.03em}
+.combo-use{font:600 12.5px/1.2 var(--body)}
+.combo-name{font-size:13.5px;font-weight:600;line-height:1.25;margin:9px 0 3px}
+.combo-score{font:400 12px/1.35 var(--mono);color:var(--muted);margin:0}
+.combo-score b{font-weight:500;color:var(--fg)}
+.pal-best{margin:0;display:flex;gap:6px 12px;flex-wrap:wrap;align-items:baseline;font-size:15.5px;font-weight:500}
+.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;min-height:440px;min-width:0}
+.sw{border:0;margin:0;background:var(--c);color:var(--t);display:flex;flex-direction:column;justify-content:space-between;gap:12px;padding:14px 11px;text-align:left;cursor:pointer;min-width:0;box-shadow:inset 0 0 0 1px var(--line);border-radius:10px;transition:transform .3s ease}
+.sw:hover{transform:translateY(-6px)}
+.sw:active{transform:scale(.98)}
+.sw:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+.sw-pct{font-family:var(--display);font-weight:900;font-stretch:100%;font-size:clamp(1.4rem,2.3vw,2.1rem);line-height:1;letter-spacing:-.03em}
+.sw-meta{display:flex;flex-direction:column;gap:3px;min-width:0}
+.sw-name{font-size:14px;font-weight:600;line-height:1.2;overflow-wrap:anywhere}
+.sw-hex{font:500 12px/1.2 var(--mono)}
+.sw-role{font:400 10.5px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.04em;opacity:.82}
+.sw-copy{font:500 10.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;opacity:0;transition:opacity .2s}
+.sw:hover .sw-copy,.sw:focus-visible .sw-copy{opacity:.9}
+
+/* photos: calm 3-up grid */
+.ex-block{margin-top:clamp(56px,8vw,110px)}
+.examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.2vw,28px);align-items:start;padding-top:20px}
+.ex{margin:0;min-width:0;position:relative}
+.photo{position:relative;display:block;aspect-ratio:4/5;max-width:100%;overflow:hidden;border-radius:8px;background:color-mix(in srgb,var(--fg) 12%,var(--bg));transition:transform .4s ease,box-shadow .4s ease;box-shadow:0 22px 40px -28px rgba(0,0,0,.6)}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.ex:hover .photo{transform:translateY(-6px);box-shadow:0 30px 50px -28px rgba(0,0,0,.65)}
+.ex:hover .photo img{transform:scale(1.03)}
+.tag{position:absolute;left:12px;top:12px;z-index:1;background:var(--fg);color:var(--bg);font:500 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;padding:7px 11px;border-radius:999px}
+.ex figcaption{display:grid;gap:3px;padding-top:16px}
+.ex-title{font-weight:600;font-size:16px}
+.ex-how{font-size:14.5px;color:var(--muted);line-height:1.45;max-width:44ch}
+.pal-badge{position:absolute;z-index:2;width:clamp(80px,8.5vw,120px);aspect-ratio:1;top:-30px;right:-18px;filter:drop-shadow(0 8px 12px rgba(0,0,0,.25));pointer-events:none;transform:rotate(-12deg)}
+.pal-badge svg{display:block;width:100%;height:auto;overflow:visible}
+.pb-bg{fill:var(--bb)}
+.pb-t{fill:var(--bt);font-family:var(--display);font-weight:800;font-size:14px;letter-spacing:2.2px;text-transform:uppercase}
+.pb-mid{fill:var(--bt)}
+.pb-no{fill:var(--bb);font-family:var(--display);font-weight:900;font-size:34px}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* sources + footer */
+.sources{padding-block:clamp(64px,9vw,120px) clamp(48px,7vw,88px)}
+.src-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,72px);margin-top:20px}
+.src-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.src-list li{border-bottom:1px solid var(--rule)}
+.src-list a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:14px 0;text-decoration:none}
+.src-list a:hover .src-t{text-decoration:underline}
+.src-t{font-weight:600}
+.src-d{display:block;font-size:14px;color:var(--ink-soft);margin-top:2px}
+.src-arrow{font-family:var(--mono)}
+.note{font-size:14.5px;color:var(--ink-soft);max-width:46ch;margin:0}
+.foot{background:var(--ink);color:var(--paper);padding-block:clamp(64px,10vw,140px) clamp(28px,4vw,44px)}
+.foot-big{font-family:var(--display);font-weight:900;font-stretch:112%;font-size:clamp(2.4rem,7.4vw,6.8rem);line-height:.9;letter-spacing:-.04em;margin:0;max-width:14ch;text-wrap:balance}
+.foot-p{font-size:clamp(1.05rem,1.6vw,1.3rem);max-width:46ch;margin:24px 0 0;color:rgba(243,243,239,.8)}
+.foot-strip{display:flex;height:16px;margin-top:clamp(40px,6vw,72px);gap:4px}
+.foot-strip i{flex:1;background:var(--c);border-radius:4px}
+.foot-sign{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:18px;font:500 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:rgba(243,243,239,.7)}
+
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:var(--paper);font:500 13px/1 var(--mono);padding:14px 18px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s,transform .35s var(--spring);z-index:60;max-width:calc(100vw - 32px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 0 0 1px rgba(243,243,239,.25)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:900px){
+  .hero-row{grid-template-columns:1fr}
+  .pal-grid{grid-template-columns:1fr}
+  .quiz-grid{grid-template-columns:1fr}
+  .swatches{min-height:360px}
+  .src-grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .examples{grid-template-columns:1fr;gap:36px}
+  .pal-built{text-align:left}
+  .tiles.six{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .s-meta{grid-template-columns:auto minmax(0,1fr)}
+  .s-meta .desc{grid-column:1 / -1}
+  .pal-badge{right:8px;top:-24px;width:76px}
+  .quiz-card{min-height:0}
+}
+@media (max-width:640px){
+  .swatches{grid-template-columns:1fr;min-height:0}
+  .sw{flex-direction:row;align-items:center;min-height:74px;padding:12px 14px}
+  .sw:hover{transform:translateX(4px)}
+  .sw-pct{order:2;font-size:1.5rem}
+  .sw-copy{display:none}
+  .chip-name{font-size:12px}
+  .combo-tile{padding:9px}
+  .combo-use{font-size:11.5px}
+  .qa{padding:14px 18px}
+}
+@media (prefers-reduced-motion:reduce){
+  .spin{animation:none}
+  .sw,.chip-strip,.photo,.photo img,.qa,.btn,.year .d>span{transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar"><span class="brand">byNika</span><span>Colour Report · 2027 edition</span></div>
+    <h1>
+      <span class="kicker">The colour report</span>
+      <span class="year" id="year" aria-label="2027" title="Tap to remix the colours"><span class="d"><span>2</span></span><span class="d"><span>0</span></span><span class="d"><span>2</span></span><span class="d"><span>7</span></span></span>
+      <span class="hero-badge" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="hb-ring" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><circle cx="100" cy="100" r="98" class="hb-bg"/><g class="spin"><text class="hb-t"><textPath href="#hb-ring">5 palettes • 15 photo mockups • 2027 •</textPath></text></g><polygon class="hb-star" points="100,62 109,89 138,89 115,106 123,134 100,117 77,134 85,106 62,89 91,89"/></svg></span>
+    </h1>
+    <div class="hero-row">
+      <div>
+        <p class="lede">Five colour palettes built from the 2027 forecasts, each with hex codes, how much of each colour to use, and real-life mockups that show it at work.</p>
+        <div class="hero-actions">
+          <button class="btn btn-fill" type="button" id="remix">Remix the colours <span class="ico" aria-hidden="true">↻</span></button>
+          <a class="btn" href="#quiz" data-jump>Take the quiz</a>
+        </div>
+        <p class="remix-now" id="remix-now" aria-live="polite">Tap 2027 to try each palette</p>
+      </div>
+      <nav class="chips" id="chips" aria-label="Jump to a palette"></nav>
+    </div>
+  </div>
+</header>
+
+<section class="forecast" id="forecast" aria-labelledby="f-title">
+  <div class="f-pin">
+    <div class="wrap f-head">
+      <div>
+        <p class="eyebrow">The forecast</p>
+        <h2 class="sec-title split" id="f-title">What 2027 looks like</h2>
+      </div>
+      <div class="f-nav"><button type="button" id="f-prev" aria-label="Previous slide">←</button><button type="button" id="f-next" aria-label="Next slide">→</button></div>
+      <p class="f-hint">Keep scrolling →</p>
+    </div>
+    <div class="f-viewport" id="f-viewport" tabindex="0" aria-label="2027 colour forecast, 6 slides">
+      <div class="f-track">
+        <article class="slide s-coty" style="--c:#2340B5;--t:#F2F1EC">
+          <span class="s-dot" aria-hidden="true"></span>
+          <p class="s-label">Colour of the Year 2027 · WGSN × Coloro</p>
+          <h3 class="s-big">Luminous Blue</h3>
+          <div class="s-meta"><span class="code">Coloro 125-28-38</span><span class="code">≈ #2340B5</span><span class="desc">A bright, deep blue that sits between cobalt and ultramarine. Named in April 2025 and carried on into autumn/winter 27/28.</span></div>
+        </article>
+        <article class="slide s-coty" style="--c:#4CC2BA;--t:#0C4A50">
+          <span class="s-dot" aria-hidden="true"></span>
+          <p class="s-label">Colour of the Year 2027 · Pantone</p>
+          <h3 class="s-big">Aqua Splash</h3>
+          <div class="s-meta"><span class="code">PANTONE 14-4812</span><span class="code">≈ #4CC2BA</span><span class="desc">“A watery blue-green hue that revives and refreshes,” says Pantone. Announced this December, and a big jump from the soft neutrals of the last two years.</span></div>
+        </article>
+        <article class="slide s-group">
+          <p class="s-label">Spring / Summer 2027 · WGSN × Coloro key colours</p>
+          <h3 class="s-title">The warm-up</h3>
+          <div class="tiles">
+            <div class="tile" style="--c:#FF6A2B;--t:#151515"><b>Energy Orange</b><span>≈ #FF6A2B · accent</span></div>
+            <div class="tile" style="--c:#FF9CC8;--t:#151515"><b>Pop Pink</b><span>≈ #FF9CC8 · accent</span></div>
+            <div class="tile" style="--c:#6F9E4C;--t:#151515"><b>Meadowland Green</b><span>≈ #6F9E4C · fresh green</span></div>
+            <div class="tile" style="--c:#C9826B;--t:#151515"><b>Clay</b><span>≈ #C9826B · warm neutral</span></div>
+          </div>
+        </article>
+        <article class="slide s-group">
+          <p class="s-label">Autumn / Winter 2027–28 · WGSN × Coloro key colours</p>
+          <h3 class="s-title">The cool-down</h3>
+          <div class="tiles">
+            <div class="tile" style="--c:#8F3C23;--t:#F3F3EF"><b>Russet</b><span>≈ #8F3C23 · rust red-brown</span></div>
+            <div class="tile" style="--c:#C8B7EE;--t:#151515"><b>Peaceful Lilac</b><span>≈ #C8B7EE · soft purple</span></div>
+            <div class="tile" style="--c:#EAB84A;--t:#151515"><b>Maize</b><span>≈ #EAB84A · golden yellow</span></div>
+            <div class="tile" style="--c:#1E3A2C;--t:#F3F3EF"><b>Deep Green</b><span>≈ #1E3A2C · forest green</span></div>
+          </div>
+        </article>
+        <article class="slide s-group">
+          <p class="s-label">Paint &amp; home brands · colours of 2027</p>
+          <h3 class="s-title">At home</h3>
+          <div class="tiles six">
+            <div class="tile" style="--c:#E3E0B4;--t:#151515"><b>Celery</b><span>Sherwin-Williams · ≈ #E3E0B4</span></div>
+            <div class="tile" style="--c:#565344;--t:#F3F3EF"><b>Grounded</b><span>Behr · #565344</span></div>
+            <div class="tile" style="--c:#AEB9A2;--t:#151515"><b>Soulful Sage</b><span>Dulux · ≈ #AEB9A2</span></div>
+            <div class="tile" style="--c:#69808B;--t:#151515"><b>Artifact</b><span>Glidden · #69808B</span></div>
+            <div class="tile" style="--c:#7A8F97;--t:#151515"><b>Cottage Door</b><span>Valspar · #7A8F97</span></div>
+            <div class="tile" style="--c:#4A1C3B;--t:#F3F3EF"><b>Wild Fig</b><span>IKEA US · ≈ #4A1C3B</span></div>
+          </div>
+        </article>
+        <article class="slide s-end">
+          <p class="s-label">My take</p>
+          <h3 class="s-title">What it means for your designs</h3>
+          <ol class="take">
+            <li><div><b>Blue leads the year</b><span>Both big forecasters picked a blue. Use it as your main colour rather than a small accent.</span></div></li>
+            <li><div><b>Earth tones stay</b><span>Clay, russet, sage and olive-brown show up in fashion and paint alike. They keep loud colours feeling warm.</span></div></li>
+            <li><div><b>One loud colour per design</b><span>Orange, pink and chartreuse work hardest at around 10% of a layout. Give them the headline, the sticker or the button.</span></div></li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="tapes" aria-hidden="true">
+  <div class="tape t1"><div class="tape-row" id="tape1"></div></div>
+  <div class="tape t2"><div class="tape-row" id="tape2"></div></div>
+</div>
+
+<section class="quiz" id="quiz" aria-labelledby="quiz-title">
+  <div class="wrap quiz-grid">
+    <div>
+      <p class="eyebrow">Quick quiz</p>
+      <h2 class="sec-title split" id="quiz-title">Which 2027 palette are you?</h2>
+      <p class="quiz-sub">Three questions, about ten seconds. Then screenshot your result for your story.</p>
+    </div>
+    <div class="quiz-card" id="quiz-card" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="pal-intro wrap" aria-labelledby="pi-title">
+  <p class="eyebrow">Five palettes</p>
+  <h2 class="sec-title split" id="pi-title">Mix them like this</h2>
+  <p class="sec-lede">Every palette has a main colour, a space colour, an accent and an ink. The bar shows roughly how much of each to use, and the pairs show which colours you can put text on. Tap any colour to copy its hex code.</p>
+</section>
+
+<main id="palettes"></main>
+
+<section class="sources wrap" aria-labelledby="src-title">
+  <p class="eyebrow">Sources</p>
+  <h2 class="sec-title split" id="src-title">Where the colours come from</h2>
+  <div class="src-grid">
+    <p class="note">The forecasters publish Coloro and Pantone codes, not hex values. Hex codes marked ≈ are my on-screen matches. Behr, Glidden and Valspar publish their own hex values, so those are exact. Supporting colours like Chalk, Foam and Midnight are my picks to make each palette work. The brands in the mockups are made up.</p>
+    <ul class="src-list">
+      <li><a href="https://www.wgsn.com/en/wgsn/press/press-releases/wgsn-and-coloro-reveal-colour-year-2027-luminous-blue-and-s-s-27-key" target="_blank" rel="noopener"><span><span class="src-t">WGSN × Coloro</span><span class="src-d">Luminous Blue and the spring/summer 27 key colours</span></span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="https://time.com/article/2026/11/24/why-aqua-splash-is-pantone-s-2027-color-of-the-year/" target="_blank" rel="noopener"><span><span class="src-t">TIME</span><span class="src-d">Why Aqua Splash is Pantone’s 2027 Color of the Year</span></span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="https://www.pantone.com/na/en-us/color-of-the-year/2027" target="_blank" rel="noopener"><span><span class="src-t">Pantone</span><span class="src-d">Color of the Year 2027: Aqua Splash</span></span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="https://www.phamfashion.com/blog/color-of-the-year-fashion" target="_blank" rel="noopener"><span><span class="src-t">Pham Fashion House</span><span class="src-d">Autumn/winter 27/28 key colours</span></span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="https://colorindicator.com/academy/2027-color-trends" target="_blank" rel="noopener"><span><span class="src-t">ColorIndicator</span><span class="src-d">2027 colours from Behr, Sherwin-Williams, Dulux, Glidden, Valspar and IKEA</span></span><span class="src-arrow" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-big split">Want a palette like this for your brand?</p>
+    <p class="foot-p">Send me a message on Instagram. I design branding, labels, menus, merch and motion, from the first sketch to the finished thing.</p>
+    <div class="foot-strip" aria-hidden="true"><i style="--c:#2340B5"></i><i style="--c:#4CC2BA"></i><i style="--c:#C9826B"></i><i style="--c:#6F9E4C"></i><i style="--c:#4A1C3B"></i></div>
+    <div class="foot-sign"><span>Made by Nika · byNika</span><span>Colour Report 2027 · December 2026</span></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- palette data ---------- */
+  var PALETTES = [
+    {
+      id:"electric-daydream", cls:"p1", name:"Electric Daydream", bg:0, fg:1, badge:[2,4], hero:[0,2,3,4],
+      built:"Built on <b>Luminous Blue</b>, the WGSN × Coloro Colour of the Year 2027",
+      mood:"Loud, bright and made for a night out. Blue carries the design, orange does the shouting and pink keeps it playful.",
+      best:"Events and music · Streetwear · App launches",
+      colours:[
+        {n:"Luminous Blue", hex:"#2340B5", role:"Main", pct:50, src:"WGSN × Coloro", approx:true},
+        {n:"Chalk", hex:"#F2F1EC", role:"Space", pct:25, src:"My pick"},
+        {n:"Energy Orange", hex:"#FF6A2B", role:"Accent", pct:12, src:"WGSN S/S 27", approx:true},
+        {n:"Pop Pink", hex:"#FF9CC8", role:"Pop", pct:8, src:"WGSN S/S 27", approx:true},
+        {n:"Midnight", hex:"#0D1230", role:"Ink", pct:5, src:"My pick"}
+      ],
+      combos:[[1,0,"Body text"],[2,4,"Headlines"],[0,3,"Big type"]],
+      photos:[
+        {img:"01_poster", title:"Gig poster", alt:"Night Swim gig poster in blue, orange and pink, pasted on a white brick wall", how:"Pasted on a white brick wall. Blue ground, orange headline, a pink sun and chalk small print."},
+        {img:"02_igpost", title:"Instagram post", alt:"Pink New Drop Friday 6 pm post on a phone lying on navy linen", how:"Pink ground with blue type, an orange star and a midnight tag."},
+        {img:"03_tee", title:"Merch tee", alt:"Off-white Stay Loud t-shirt with a blue badge on a hanger against an orange wall", how:"Chalk tee with a blue badge and pink lettering, against an orange wall."}
+      ]
+    },
+    {
+      id:"pool-party", cls:"p2", name:"Pool Party", bg:1, fg:4, badge:[3,4], hero:[4,0,2,4],
+      built:"Built on <b>Aqua Splash</b>, the Pantone Colour of the Year 2027",
+      mood:"Fresh, cool and sunny. Aqua is the hero, lilac and lemon add the fun, and deep lagoon keeps every word readable.",
+      best:"Drinks · Summer menus · Skincare",
+      colours:[
+        {n:"Aqua Splash", hex:"#4CC2BA", role:"Main", pct:40, src:"Pantone", approx:true},
+        {n:"Foam", hex:"#EFF8F5", role:"Space", pct:30, src:"My pick"},
+        {n:"Peaceful Lilac", hex:"#C8B7EE", role:"Support", pct:14, src:"WGSN A/W 27", approx:true},
+        {n:"Lemon Ice", hex:"#F4E36B", role:"Pop", pct:8, src:"My pick"},
+        {n:"Deep Lagoon", hex:"#0C4A50", role:"Ink", pct:8, src:"My pick"}
+      ],
+      combos:[[4,1,"Body text"],[4,3,"Labels"],[4,0,"Buttons"]],
+      photos:[
+        {img:"04_cans", title:"Drink cans", alt:"Two Fizz Club cans in aqua and lemon on the edge of a pool", how:"Two flavours, one system. Aqua and lemon swap places and the lagoon type stays."},
+        {img:"05_menu", title:"Summer menu", alt:"Poolside drinks menu card on a white table beside a pool", how:"Foam card, lagoon text, a lilac tag and a lemon sun."},
+        {img:"06_sticker", title:"Die-cut sticker", alt:"Round Good Times Only sticker on a yellow notebook", how:"Lagoon base, an aqua ring of text and a lilac centre."}
+      ]
+    },
+    {
+      id:"sunbaked", cls:"p3", name:"Sunbaked", bg:2, fg:0, badge:[3,2], hero:[1,2,3,4],
+      built:"Built on WGSN’s <b>Clay, Russet and Maize</b>, with Behr’s 2027 colour <b>Grounded</b>",
+      mood:"Warm, earthy and handmade. It feels like terracotta in the sun, which makes it great for food, coffee and craft brands.",
+      best:"Coffee and food · Ceramics · Spirits labels",
+      colours:[
+        {n:"Bone", hex:"#EFE5D5", role:"Space", pct:40, src:"My pick"},
+        {n:"Clay", hex:"#C9826B", role:"Main", pct:30, src:"WGSN S/S 27", approx:true},
+        {n:"Russet", hex:"#8F3C23", role:"Support", pct:15, src:"WGSN A/W 27", approx:true},
+        {n:"Maize", hex:"#EAB84A", role:"Accent", pct:10, src:"WGSN A/W 27", approx:true},
+        {n:"Grounded", hex:"#565344", role:"Ink", pct:5, src:"Behr 2027"}
+      ],
+      combos:[[2,0,"Body text"],[3,2,"Big type"],[0,4,"Labels"]],
+      photos:[
+        {img:"07_bag", title:"Coffee bag", alt:"Sol Roasters coffee bag on a terracotta kitchen counter with beans and a cup", how:"Bone bag, russet type, a maize sun and a clay stripe."},
+        {img:"08_bottle", title:"Bottle label", alt:"Agave Sol bottle with a cream label in front of a sunny yellow wall", how:"Olive glass, a bone label, russet lettering and a thin maize line."},
+        {img:"09_cards", title:"Business cards", alt:"Clay and cream Studio Barro business cards on olive linen", how:"A clay front with a maize logo, and a bone back with russet text."}
+      ]
+    },
+    {
+      id:"kitchen-garden", cls:"p4", name:"Kitchen Garden", bg:0, fg:3, badge:[4,3], hero:[1,3,4,2],
+      built:"Built on WGSN’s <b>Meadowland Green and Deep Green</b>, with Sherwin-Williams’ <b>Celery</b> and Dulux’s <b>Soulful Sage</b>",
+      mood:"Calm, green and good for you. Three greens do the work and one radish pink adds the bite.",
+      best:"Bakeries and cafés · Wellness · Home and garden",
+      colours:[
+        {n:"Celery", hex:"#E3E0B4", role:"Space", pct:40, src:"Sherwin-Williams", approx:true},
+        {n:"Meadowland Green", hex:"#6F9E4C", role:"Main", pct:22, src:"WGSN S/S 27", approx:true},
+        {n:"Soulful Sage", hex:"#AEB9A2", role:"Support", pct:18, src:"Dulux 2027", approx:true},
+        {n:"Deep Green", hex:"#1E3A2C", role:"Ink", pct:12, src:"WGSN A/W 27", approx:true},
+        {n:"Radish", hex:"#E4566A", role:"Pop", pct:8, src:"My pick"}
+      ],
+      combos:[[3,0,"Body text"],[3,2,"Buttons"],[4,3,"Big type"]],
+      photos:[
+        {img:"10_web", title:"Bakery website", alt:"Greenhouse bakery website on a laptop on a cafe table by a green wall", how:"Celery page with deep green text and buttons. Radish is only for the underline and the loaf."},
+        {img:"11_box", title:"Bakery box", alt:"Green Greenhouse bakery box tied with a pink ribbon next to a sourdough loaf", how:"Meadow green box, radish ribbon and a celery seal."},
+        {img:"12_seeds", title:"Seed packet", alt:"Radish seed packet on garden soil with fresh radishes and a trowel", how:"Celery packet, deep green type and a radish drawn on sage."}
+      ]
+    },
+    {
+      id:"after-hours", cls:"p5", name:"After Hours", bg:0, fg:1, badge:[4,3], hero:[0,2,3,0],
+      built:"Built on IKEA’s 2027 colour <b>Wild Fig</b>, with Valspar’s <b>Cottage Door</b>",
+      mood:"Dark, moody and a little bit luxe. Fig and night set the mood, cottage door cools it down and chartreuse lights it up.",
+      best:"Candles and beauty · Cocktail bars · Books and fashion",
+      colours:[
+        {n:"Wild Fig", hex:"#4A1C3B", role:"Main", pct:45, src:"IKEA US 2027", approx:true},
+        {n:"Fig Milk", hex:"#F1E7EC", role:"Space", pct:20, src:"My pick"},
+        {n:"Cottage Door", hex:"#7A8F97", role:"Support", pct:15, src:"Valspar 2027"},
+        {n:"Night", hex:"#1E0D19", role:"Ink", pct:12, src:"My pick"},
+        {n:"Chartreuse", hex:"#D6E05A", role:"Pop", pct:8, src:"My pick"}
+      ],
+      combos:[[4,0,"Headlines"],[1,3,"Body text"],[0,2,"Big type"]],
+      photos:[
+        {img:"13_candle", title:"Candle label", alt:"Fig and Smoke candle in a dark jar, lit, on a bedside table", how:"A dark jar with a fig milk label, fig type and a chartreuse line."},
+        {img:"14_book", title:"Book cover", alt:"Night Garden paperback in plum and chartreuse on a velvet throw with glasses", how:"Fig cover with a chartreuse title and moon, and cottage door leaves."},
+        {img:"15_match", title:"Matchbox", alt:"Chartreuse Bar Higo matchbox, half open, next to a green cocktail on a dark bar", how:"Chartreuse sleeve, fig lettering and a night-purple tray."}
+      ]
+    }
+  ];
+  var HERO_DEFAULT = ["#2340B5","#4CC2BA","#C9826B","#4A1C3B"];
+
+  /* ---------- colour maths ---------- */
+  function lum(hex){
+    var n = parseInt(hex.slice(1),16);
+    var c = [(n>>16)&255,(n>>8)&255,n&255].map(function(v){v/=255;return v<=0.04045?v/12.92:Math.pow((v+0.055)/1.055,2.4);});
+    return 0.2126*c[0]+0.7152*c[1]+0.0722*c[2];
+  }
+  function contrast(a,b){var x=lum(a),y=lum(b);return (Math.max(x,y)+0.05)/(Math.min(x,y)+0.05);}
+  function rating(r){
+    if(r>=7) return "AAA · any text";
+    if(r>=4.5) return "AA · body text";
+    if(r>=3) return "AA large · big text only";
+    return "Shapes only";
+  }
+  function textOn(hex, all){
+    var s = all.slice().sort(function(a,b){return lum(a)-lum(b);});
+    var dark=s[0], light=s[s.length-1];
+    return contrast(hex,dark)>=contrast(hex,light)?dark:light;
+  }
+  function hexes(p){return p.colours.map(function(c){return c.hex;});}
+
+  /* ---------- hero ---------- */
+  var digits = document.querySelectorAll(".year .d>span");
+  function paintDigits(cols){ for(var i=0;i<digits.length;i++){ digits[i].style.setProperty("--dc",cols[i]); } }
+  paintDigits(HERO_DEFAULT);
+  var ROT = ["-3deg","2deg","-1deg","3deg","-2deg"];
+  document.getElementById("chips").innerHTML = PALETTES.map(function(p,i){
+    var strip = p.colours.map(function(c){return '<i style="--c:'+c.hex+';flex:'+c.pct+'"></i>';}).join("");
+    return '<a class="chip" href="#'+p.id+'" data-jump><span class="chip-strip" style="--rot:'+ROT[i]+'">'+strip+'</span><span class="chip-no">0'+(i+1)+'</span><span class="chip-name">'+p.name+'</span></a>';
+  }).join("");
+
+  var remixIdx = -1, nowEl = document.getElementById("remix-now");
+  function remix(){
+    remixIdx = (remixIdx + 1) % (PALETTES.length + 1);
+    var p = PALETTES[remixIdx], cols;
+    if(p){ var h=hexes(p); cols = p.hero.map(function(k){return h[k];}); nowEl.textContent = "Now showing: " + p.name; }
+    else { cols = HERO_DEFAULT; nowEl.textContent = "Back to the mix of all five"; }
+    paintDigits(cols);
+  }
+  document.getElementById("remix").addEventListener("click",remix);
+  document.getElementById("year").addEventListener("click",remix);
+
+  /* ---------- tapes ---------- */
+  var TAPE1 = ["Luminous Blue","Aqua Splash","Energy Orange","Pop Pink","Clay","Russet","Maize"];
+  var TAPE2 = ["Meadowland Green","Peaceful Lilac","Wild Fig","Celery","Soulful Sage","Deep Green","Grounded"];
+  function tapeHTML(list){ var one = list.map(function(t){return "<span>"+t+"</span><i></i>";}).join(""); return one+one+one; }
+  document.getElementById("tape1").innerHTML = tapeHTML(TAPE1);
+  document.getElementById("tape2").innerHTML = tapeHTML(TAPE2);
+
+  /* ---------- palettes ---------- */
+  document.getElementById("palettes").innerHTML = PALETTES.map(function(p,i){
+    var hx = hexes(p);
+    var vars = hx.map(function(h,k){return "--k"+k+":"+h;}).join(";");
+    var sw = p.colours.map(function(c){
+      return '<button class="sw" type="button" data-hex="'+c.hex+'" data-name="'+c.n+'" style="--c:'+c.hex+';--t:'+textOn(c.hex,hx)+'" aria-label="Copy '+c.n+' '+c.hex+'">'+
+        '<span class="sw-pct">'+c.pct+'%</span>'+
+        '<span class="sw-meta"><span class="sw-name">'+c.n+'</span><span class="sw-hex">'+(c.approx?'≈ ':'')+c.hex+'</span><span class="sw-role">'+c.role+' · '+c.src+'</span><span class="sw-copy">Tap to copy</span></span></button>';
+    }).join("");
+    var ratio = p.colours.map(function(c){
+      return '<span class="seg" style="--c:'+c.hex+';--t:'+textOn(c.hex,hx)+';flex:'+c.pct+'"><span>'+c.pct+'</span></span>';
+    }).join("");
+    var combos = p.combos.map(function(cb){
+      var F=p.colours[cb[0]], B=p.colours[cb[1]], r=contrast(F.hex,B.hex);
+      return '<div class="combo"><div class="combo-tile" style="background:'+B.hex+';color:'+F.hex+'"><span class="combo-aa">Aa</span><span class="combo-use">'+cb[2]+'</span></div>'+
+        '<p class="combo-name">'+F.n+' on '+B.n+'</p><p class="combo-score"><b>'+r.toFixed(1)+':1</b> '+rating(r)+'</p></div>';
+    }).join("");
+    var no = "0"+(i+1);
+    var badge = '<span class="pal-badge" style="--bb:'+hx[p.badge[0]]+';--bt:'+hx[p.badge[1]]+'" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="pb-'+p.id+'" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><circle cx="100" cy="100" r="98" class="pb-bg"/><g class="spin pb-spin"><text class="pb-t"><textPath href="#pb-'+p.id+'">Palette '+no+' • tap a colour • 2027 •</textPath></text></g><circle cx="100" cy="100" r="40" class="pb-mid"/><text x="100" y="112" text-anchor="middle" class="pb-no">'+no+'</text></svg></span>';
+    var ex = p.photos.map(function(ph,k){
+      return '<figure class="ex">'+(k===0?badge:'')+'<span class="photo"><span class="tag">'+ph.title+'</span><img src="img/'+ph.img+'.jpg" alt="'+ph.alt+'" width="1200" height="1500" loading="'+(i===0?'eager':'lazy')+'" decoding="async"></span>'+
+        '<figcaption><span class="ex-title">'+ph.title+'</span><span class="ex-how">'+ph.how+'</span></figcaption></figure>';
+    }).join("");
+    return '<section class="pal '+p.cls+'" id="'+p.id+'" style="'+vars+';--bg:var(--k'+p.bg+');--fg:var(--k'+p.fg+')" aria-labelledby="'+p.id+'-t">'+
+      '<div class="wrap">'+
+        '<div class="pal-top"><p class="pal-no">Palette '+no+' <span>/ 05</span></p><p class="pal-built">'+p.built+'</p></div>'+
+        '<h2 class="pal-name split" id="'+p.id+'-t">'+p.name+'</h2>'+
+        '<div class="pal-grid">'+
+          '<div class="pal-info">'+
+            '<p class="pal-mood">'+p.mood+'</p>'+
+            '<div class="block"><h3 class="mini">How much of each</h3><div class="ratio">'+ratio+'</div></div>'+
+            '<div class="block"><h3 class="mini">Pairs that work</h3><div class="combos">'+combos+'</div></div>'+
+            '<p class="pal-best"><span class="mini">Best for</span> '+p.best+'</p>'+
+          '</div>'+
+          '<div class="swatches" aria-label="'+p.name+' colours">'+sw+'</div>'+
+        '</div>'+
+        '<div class="block ex-block"><h3 class="mini">In real life</h3><div class="examples">'+ex+'</div></div>'+
+      '</div></section>';
+  }).join("");
+
+  /* split headings: words (and letters where asked) */
+  Array.prototype.forEach.call(document.querySelectorAll(".split"),function(el){
+    var text = el.textContent.trim(), words = text.split(/\s+/);
+    el.innerHTML = '<span class="sr">'+text+'</span><span aria-hidden="true">'+words.map(function(w){
+      return '<span class="w"><span>'+w+'</span></span>';
+    }).join(" ")+'</span>';
+  });
+
+  /* ---------- quiz ---------- */
+  var QUIZ = [
+    {q:"Pick a Friday night", a:["Dancing till 2 am","A pool party with friends","A long dinner on a terrace","Farmers market, then a picnic","A candlelit cocktail bar"], order:[2,0,4,1,3]},
+    {q:"Pick a drink", a:["Something neon","Frozen lemonade","Mezcal on the rocks","A fresh green juice","A fig negroni"], order:[1,3,0,4,2]},
+    {q:"Pick a soundtrack", a:["Club anthems","Summer pop","Bossa nova","Acoustic mornings","Late-night jazz"], order:[4,2,1,0,3]}
+  ];
+  var card = document.getElementById("quiz-card"), step = 0, picks = [];
+  function dots(){ var s=""; for(var i=0;i<QUIZ.length;i++){ s += '<i class="'+(i<=step?'on':'')+'"></i>'; } return s; }
+  function renderQ(){
+    var Q = QUIZ[step];
+    card.innerHTML = '<p class="q-step"><span class="q-dots" aria-hidden="true">'+dots()+'</span>Question '+(step+1)+' of '+QUIZ.length+'</p>'+
+      '<p class="q-q">'+Q.q+'</p><div class="q-answers">'+
+      Q.order.map(function(pi){ var p=PALETTES[pi], main=p.colours.filter(function(c){return c.role==="Main";})[0].hex;
+        return '<button type="button" class="qa" data-p="'+pi+'" style="--h:'+main+';--ht:'+textOn(main,hexes(p))+'">'+Q.a[pi]+'</button>'; }).join("")+'</div>';
+    animIn();
+  }
+  function renderResult(){
+    var score=[0,0,0,0,0]; picks.forEach(function(p){score[p]++;});
+    var best = picks[picks.length-1], max = -1;
+    score.forEach(function(s,i){ if(s>max){max=s;} });
+    if(score[best] !== max){ best = score.indexOf(max); }
+    var p = PALETTES[best];
+    card.innerHTML = '<div class="q-result"><p class="q-step"><span class="q-dots" aria-hidden="true">'+dots()+'</span>Your 2027 palette</p>'+
+      '<p class="q-name">You’re '+p.name+'</p>'+
+      '<div class="q-strip" aria-hidden="true">'+p.colours.map(function(c){return '<i style="--c:'+c.hex+';flex:'+c.pct+'"></i>';}).join("")+'</div>'+
+      '<p class="q-mood">'+p.mood+'</p>'+
+      '<div class="q-actions"><a class="btn btn-fill" href="#'+p.id+'" data-jump>See your palette ↓</a><button type="button" class="btn" id="q-again">Take it again</button></div>'+
+      '<p class="q-share">Screenshot it and share it on your story</p></div>';
+    animIn();
+  }
+  function animIn(){
+    if(reduce || !window.gsap) return;
+    gsap.from(card.children,{y:12,opacity:0,duration:.4,stagger:.04,ease:"power2.out"});
+  }
+  card.addEventListener("click",function(e){
+    var a = e.target.closest(".qa");
+    if(a){ picks.push(+a.getAttribute("data-p")); step++; if(step<QUIZ.length){ renderQ(); } else { step = QUIZ.length-1; renderResult(); } return; }
+    if(e.target.closest("#q-again")){ step=0; picks=[]; renderQ(); }
+  });
+  renderQ();
+
+  /* ---------- copy hex ---------- */
+  var toastEl = document.getElementById("toast"), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg; toastEl.classList.add("on");
+    clearTimeout(toastTimer); toastTimer = setTimeout(function(){toastEl.classList.remove("on");},1800);
+  }
+  document.addEventListener("click",function(e){
+    var b = e.target.closest(".sw"); if(!b) return;
+    var hex = b.getAttribute("data-hex"), name = b.getAttribute("data-name");
+    function fallback(){
+      var ta=document.createElement("textarea"); ta.value=hex; ta.setAttribute("readonly","");
+      ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select();
+      var ok=false; try{ok=document.execCommand("copy");}catch(_){}
+      ta.remove(); toast(ok?("Copied "+name+" "+hex):(name+": "+hex));
+    }
+    try{
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(hex).then(function(){toast("Copied "+name+" "+hex);},fallback);
+      } else fallback();
+    }catch(_){fallback();}
+  });
+
+  /* ---------- jump links ---------- */
+  document.addEventListener("click",function(e){
+    var a = e.target.closest("a[data-jump]"); if(!a) return;
+    var t = document.querySelector(a.getAttribute("href")); if(!t) return;
+    e.preventDefault();
+    window.scrollTo({top:t.getBoundingClientRect().top+window.pageYOffset,behavior:reduce?"auto":"smooth"});
+  });
+
+  /* ---------- forecast fallback controls ---------- */
+  var fvp = document.getElementById("f-viewport");
+  var slides = fvp.querySelectorAll(".slide");
+  function stepSlide(dir){ fvp.scrollBy({left:dir*(slides[0].getBoundingClientRect().width + 16),behavior:"smooth"}); }
+  document.getElementById("f-prev").addEventListener("click",function(){stepSlide(-1);});
+  document.getElementById("f-next").addEventListener("click",function(){stepSlide(1);});
+  fvp.addEventListener("keydown",function(e){
+    if(document.documentElement.classList.contains("is-motion")) return;
+    if(e.key==="ArrowRight"){e.preventDefault();stepSlide(1);}
+    if(e.key==="ArrowLeft"){e.preventDefault();stepSlide(-1);}
+  });
+
+  /* ---------- scroll animation (calm) ---------- */
+  if(reduce || !window.gsap || !window.ScrollTrigger) return;
+  gsap.registerPlugin(ScrollTrigger);
+  ScrollTrigger.config({ignoreMobileResize:true});
+  document.documentElement.classList.add("is-motion");
+  var OPEN = "inset(0% 0% 0% 0%)";
+
+  /* hero */
+  var tl = gsap.timeline({defaults:{ease:"power3.out"}});
+  tl.from(".year .d>span",{yPercent:110,duration:1,stagger:.08,ease:"power4.out"})
+    .from(".kicker",{y:20,opacity:0,duration:.6},0)
+    .from(".hero-badge",{scale:.7,opacity:0,duration:.6},.55)
+    .from(".chip",{y:28,opacity:0,duration:.7,stagger:.06},.25)
+    .from(".lede,.hero-actions,.remix-now",{y:14,opacity:0,duration:.6,stagger:.05},.35);
+
+  gsap.to(".progress span",{scaleX:1,ease:"none",scrollTrigger:{start:0,end:"max",scrub:.2}});
+
+  /* headings: words slide up out of a mask */
+  gsap.utils.toArray(".split").forEach(function(el){
+    gsap.from(el.querySelectorAll(".w>span"),{yPercent:110,duration:.9,ease:"power4.out",stagger:.06,scrollTrigger:{trigger:el,start:"top 88%"}});
+  });
+
+  /* forecast: vertical scroll moves the slides sideways */
+  var track = document.querySelector(".f-track");
+  function dist(){return Math.max(0,track.scrollWidth-fvp.clientWidth);}
+  var hs = gsap.to(track,{x:function(){return -dist();},ease:"none",
+    scrollTrigger:{trigger:".f-pin",start:"top top",end:function(){return "+="+dist();},pin:true,scrub:.6,invalidateOnRefresh:true,anticipatePin:1}});
+  gsap.utils.toArray(".slide .tile, .take li").forEach(function(el){
+    gsap.fromTo(el,{clipPath:"inset(100% 0% 0% 0%)"},{clipPath:OPEN,duration:.8,ease:"power3.out",scrollTrigger:{trigger:el,containerAnimation:hs,start:"left 88%"}});
+  });
+
+  /* tapes drift a little with the scroll */
+  gsap.fromTo("#tape1",{xPercent:0},{xPercent:-12,ease:"none",scrollTrigger:{trigger:".tapes",start:"top bottom",end:"bottom top",scrub:.5}});
+  gsap.fromTo("#tape2",{xPercent:-20},{xPercent:-8,ease:"none",scrollTrigger:{trigger:".tapes",start:"top bottom",end:"bottom top",scrub:.5}});
+
+  /* palettes */
+  gsap.utils.toArray(".pal").forEach(function(sec){
+    gsap.from(sec.querySelectorAll(".pal-top, .pal-mood, .pal-best"),{y:18,opacity:0,duration:.7,stagger:.06,ease:"power3.out",scrollTrigger:{trigger:sec,start:"top 78%"}});
+    gsap.fromTo(sec.querySelectorAll(".sw"),{clipPath:"inset(100% 0% 0% 0% round 10px)"},{clipPath:"inset(0% 0% 0% 0% round 10px)",duration:1,ease:"power3.out",stagger:.07,scrollTrigger:{trigger:sec.querySelector(".swatches"),start:"top 84%"}});
+    gsap.from(sec.querySelectorAll(".seg"),{scaleX:0,transformOrigin:"0% 50%",duration:.8,ease:"power3.out",stagger:.05,scrollTrigger:{trigger:sec.querySelector(".ratio"),start:"top 90%"}});
+    gsap.from(sec.querySelectorAll(".combo"),{y:24,opacity:0,duration:.7,ease:"power3.out",stagger:.07,scrollTrigger:{trigger:sec.querySelector(".combos"),start:"top 90%"}});
+    gsap.from(sec.querySelectorAll(".ex"),{y:40,opacity:0,duration:.9,ease:"power3.out",stagger:.1,scrollTrigger:{trigger:sec.querySelector(".examples"),start:"top 85%"}});
+  });
+
+  /* footer */
+  gsap.from(".foot-strip i",{scaleY:0,transformOrigin:"50% 100%",duration:.7,stagger:.06,ease:"power3.out",scrollTrigger:{trigger:".foot-strip",start:"top 95%"}});
+
+  if(document.fonts && document.fonts.ready){document.fonts.ready.then(function(){ScrollTrigger.refresh();});}
+  window.addEventListener("load",function(){ScrollTrigger.refresh();});
+})();
+</script>
+</body>
+</html>
